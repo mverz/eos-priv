@@ -93,10 +93,8 @@ namespace eos
 
         // Use b pole mass according to [BFS:2001A], Sec. 3.1, paragraph Quark Masses,
         // then replace b pole mass by the PS mass.
-        complex<double> Y_top = // Y_top_c * CharmLoops::h(mu, s, m_c_pole);
-                +Y_top_b * CharmLoops::h(mu, q2, m_b_PS);
-        +Y_top_0 * CharmLoops::h(mu, q2);
-        +Y_top_;
+        complex<double> Y_top = // Y_top_c * CharmLoops::h(mu, s, m_c_pole)
+                +Y_top_b * CharmLoops::h(mu, q2, m_b_PS) + Y_top_0 * CharmLoops::h(mu, q2) + Y_top_;
         // cf. [BFS:2004A], Eq. (43), p. 24
         complex<double> Y_up = (4.0 / 3.0 * wc.c1() + wc.c2())
                                * ( // CharmLoops::h(mu, s, m_c_pole)

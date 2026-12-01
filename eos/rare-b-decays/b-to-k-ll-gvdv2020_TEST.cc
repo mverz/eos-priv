@@ -104,7 +104,7 @@ class BToKDileptonGvDV2020Test : public TestCase
 
 
             TEST_CHECK_RELATIVE_ERROR_C(amps.F_A, complex<double>(2.803705304, 6.000000000), eps);
-            TEST_CHECK_RELATIVE_ERROR_C(amps.F_V, complex<double>(116.5855166, 136.0359514), eps);
+            TEST_CHECK_RELATIVE_ERROR_C(amps.F_V, complex<double>(116.6206458, 136.1025696), eps);
             TEST_CHECK_RELATIVE_ERROR_C(amps.F_S, complex<double>(3.128079910, 5.971788919), eps);
             TEST_CHECK_RELATIVE_ERROR_C(amps.F_P, complex<double>(3.752453111, 6.011203332), eps);
             TEST_CHECK_RELATIVE_ERROR_C(amps.F_T, complex<double>(6.062177880, 9.430054481), eps);
